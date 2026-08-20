@@ -1,0 +1,18 @@
+export const SWATCHES: { label: string; hex: string }[] = [
+  { label: "Onyx", hex: "#111113" },
+  { label: "Bone", hex: "#eae6dd" },
+  { label: "Silver", hex: "#b9bdc4" },
+  { label: "Graphite", hex: "#3a3d42" },
+  { label: "Electric Blue", hex: "#3c6dff" },
+  { label: "Ice", hex: "#cfe9ff" },
+  { label: "Crimson", hex: "#c22b3a" },
+  { label: "Amber", hex: "#e08a2c" },
+  { label: "Emerald", hex: "#1f8f5f" },
+  { label: "Violet", hex: "#6f4bd1" },
+  { label: "Blush", hex: "#e2a1b0" },
+  { label: "Gold", hex: "#c9a24b" },
+  { label: "Chrome", hex: "#dfe3e6" },
+  { label: "Magenta", hex: "#e01e8f" },
+  { label: "Cyan", hex: "#22d1e0" },
+  { label: "Charcoal", hex: "#232427" },
+];
